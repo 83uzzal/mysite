@@ -5,26 +5,23 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#10121c">
-
   <title>Dating Links - LollieFossell50086</title>
 
   <style>
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     body {
       margin: 0;
       padding: 14px;
       font-family: Arial, sans-serif;
       background: #10121c;
-      color: #ffffff;
+      color: #fff;
     }
 
     .container {
       width: 100%;
       max-width: 480px;
-      margin: 0 auto;
+      margin: auto;
     }
 
     .header {
@@ -42,7 +39,6 @@
       color: #c5c7d4;
       font-size: 14px;
       line-height: 1.5;
-      margin: 0 0 5px;
     }
 
     .counter {
@@ -65,11 +61,10 @@
       border-radius: 11px;
       background: #ff6b91;
       border: 1px solid #ff8eaa;
-      color: #ffffff;
+      color: white;
       text-decoration: none;
       font-size: 15px;
       font-weight: bold;
-      text-align: center;
     }
 
     .links {
@@ -87,22 +82,16 @@
       border-radius: 11px;
       background: #292d42;
       border: 1px solid #414760;
-      color: #ffffff;
+      color: white;
       text-decoration: none;
       font-size: 14px;
       font-weight: bold;
       text-align: center;
-      -webkit-tap-highlight-color: transparent;
-      transition: background 0.2s, border-color 0.2s;
     }
 
     .link-btn.clicked {
       background: #168344;
       border-color: #4ade80;
-    }
-
-    .link-btn:active {
-      opacity: 0.8;
     }
 
     .footer {
@@ -120,20 +109,19 @@
 
     @media (min-width: 390px) {
       .links {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(3, 1fr);
       }
     }
 
     @media (min-width: 600px) {
       .links {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
+        grid-template-columns: repeat(4, 1fr);
       }
     }
   </style>
 </head>
 
 <body>
-
   <main class="container">
 
     <header class="header">
@@ -146,35 +134,37 @@
       মোট ৫০টি লিংক
     </div>
 
-    <a
-      class="ipfighter-btn"
-      href="https://ipfighter.com/"
-      target="_blank"
-      rel="noopener noreferrer"
-    >
+    <a class="ipfighter-btn"
+       href="https://ipfighter.com/"
+       target="_blank"
+       rel="noopener noreferrer">
       Open IP Fighter
     </a>
 
-    <nav class="links" id="links" aria-label="Dating links">
+    <nav class="links" id="links"
+         aria-label="Dating links">
     </nav>
 
     <footer class="footer">
       শুধুমাত্র ১৮ বছর বা তার বেশি বয়সীদের জন্য।<br>
       Contact:
-      <a href="mailto:davismiya874@gmail.com">
-        davismiya874@gmail.com
+      <a href="mailto:uzzal2011@gmail.com">
+        uzzal2011@gmail.com
       </a>
     </footer>
 
   </main>
 
   <script>
-    // New DreamIntim Base URL
+    // Your new base URL
     const baseUrl =
-      "https://dreamintim.com/YkpD1Dg5?aid=hbkappadak&kid=hxpaaxhzbxb&clickid=%7Bclickid%7D&sub1=MiTel&sub2=Test_1&sub3=AdultDating&s2%7BofferId%7D%7BofferName%7D%7BofferNumber%7D%7Bregion%7D%7Bcountry%7D";
+      "https://lovelygirlshere.com/JZGBDxLv?aid=hbzzphfazk&kid=hxxkdazxdab&clickid=%7Bclickid%7D&sub1=MiTel&sub2=Test_1&sub3=AdultDating&s2%7BofferId%7D%7BofferName%7D%7BofferNumber%7D%7Bregion%7D%7Bcountry%7D";
 
-    const linksContainer = document.getElementById("links");
-    const counter = document.getElementById("counter");
+    const linksContainer =
+      document.getElementById("links");
+
+    const counter =
+      document.getElementById("counter");
 
     // Create 50 unique links
     for (let i = 1; i <= 50; i++) {
@@ -194,7 +184,7 @@
 
       const storageKey = "clickedDatingLink_" + i;
 
-      // Restore previously clicked links
+      // Restore clicked status
       try {
         if (localStorage.getItem(storageKey) === "yes") {
           link.classList.add("clicked");
@@ -222,6 +212,5 @@
       "মোট " + linksContainer.children.length + "টি লিংক";
 
   </script>
-
 </body>
 </html>
