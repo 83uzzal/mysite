@@ -8,7 +8,9 @@
   <title>Dating Links</title>
 
   <style>
-    * { box-sizing: border-box; }
+    * {
+      box-sizing: border-box;
+    }
 
     body {
       margin: 0;
@@ -123,6 +125,7 @@
 </head>
 
 <body>
+
   <main class="container">
 
     <header class="header">
@@ -130,13 +133,15 @@
       <p>Explore Dating Links</p>
     </header>
 
+    <!-- Special CPA Link -->
     <a class="new-offer-btn"
-       href="https://sparkleslove.com/FT3nN7D8?aid=hbkaffpkfx&kid=hxxkkddkghx"
+       href="https://cpajunkie.trcpa.link/click?camp=2400&pubid=2113"
        target="_blank"
        rel="noopener noreferrer">
       Special Link
     </a>
 
+    <!-- IP Fighter -->
     <a class="ipfighter-btn"
        href="https://ipfighter.com/"
        target="_blank"
@@ -144,6 +149,7 @@
       Open IP Fighter
     </a>
 
+    <!-- 50 Dating Links -->
     <nav class="links" id="links"
          aria-label="Dating links">
     </nav>
@@ -159,13 +165,15 @@
   </main>
 
   <script>
+
+    // Base Dating URL
     const baseUrl =
       "https://sparkleslove.com/FT3nN7D8?aid=hbkaffpkfx&kid=hxxkkddkghx";
 
     const linksContainer =
       document.getElementById("links");
 
-    // Create 50 unique links
+    // Generate 50 unique links
     for (let i = 1; i <= 50; i++) {
 
       const url = new URL(baseUrl);
@@ -181,7 +189,8 @@
       link.rel = "noopener noreferrer";
       link.textContent = "Link " + i;
 
-      const storageKey = "clickedDatingLink_" + i;
+      const storageKey =
+        "clickedDatingLink_" + i;
 
       // Restore clicked status
       try {
@@ -191,7 +200,7 @@
         }
       } catch (error) {}
 
-      // Mark clicked link green
+      // Save clicked status
       link.addEventListener("click", function () {
 
         link.classList.add("clicked");
@@ -205,6 +214,8 @@
 
       linksContainer.appendChild(link);
     }
+
   </script>
+
 </body>
 </html>
